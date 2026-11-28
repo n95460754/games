@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**5999 auto games so far.** Newest first:
+**6000 auto games so far.** Newest first:
 
+- 🐦 [Neon Flap #6000](games/game-6000.html) — Flap · Neon theme · added 2026-11-28 22:34 UTC
 - 🐦 [Sunset Flap #5999](games/game-5999.html) — Flap · Sunset theme · added 2026-11-28 22:29 UTC
 - 🧱 [Block Dodge #5998](games/game-5998.html) — Dodge · Block theme · added 2026-11-28 22:24 UTC
 - 🧱 [Space Breaker #5997](games/game-5997.html) — Breaker · Space theme · added 2026-11-28 22:19 UTC
