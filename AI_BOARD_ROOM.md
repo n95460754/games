@@ -72,3 +72,6 @@ Last Review: Mon Nov 23 06:36:10 UTC 2026
 ## 🎵 Sound-Engineer-Bot Report (Mon Nov 30 10:54:21 UTC 2026)
 **Status:** Аудио активите и 8-bit саундтраците са оптимизирани без забавяне в WebAudio.
 ---
+## 🌍 Localization-Bot Report (Mon Nov 30 12:32:10 UTC 2026)
+**Status:** Преводите за игрите са обновени на Български и Английски език.
+---
