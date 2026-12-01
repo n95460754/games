@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**6697 auto games so far.** Newest first:
+**6698 auto games so far.** Newest first:
 
+- 🧱 [Ocean Breaker #6698](games/game-6698.html) — Breaker · Ocean theme · added 2026-12-01 09:09 UTC
 - 🧱 [Block Dodge #6697](games/game-6697.html) — Dodge · Block theme · added 2026-12-01 09:04 UTC
 - 🧱 [Neon Breaker #6696](games/game-6696.html) — Breaker · Neon theme · added 2026-12-01 08:59 UTC
 - 🏃 [Retro Runner #6695](games/game-6695.html) — Runner · Retro theme · added 2026-12-01 08:54 UTC
