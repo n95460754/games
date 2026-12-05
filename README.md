@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**7788 auto games so far.** Newest first:
+**7789 auto games so far.** Newest first:
 
+- 🔫 [Block Blaster #7789](games/game-7789.html) — Blaster · Block theme · added 2026-12-05 04:56 UTC
 - 🧺 [Ocean Catch #7788](games/game-7788.html) — Catch · Ocean theme · added 2026-12-05 04:51 UTC
 - 🏃 [Ice Runner #7787](games/game-7787.html) — Runner · Ice theme · added 2026-12-05 04:46 UTC
 - 🧺 [Ice Catch #7786](games/game-7786.html) — Catch · Ice theme · added 2026-12-05 04:41 UTC
