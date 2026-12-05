@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**7894 auto games so far.** Newest first:
+**7895 auto games so far.** Newest first:
 
+- 🐍 [Toxic Snake #7895](games/game-7895.html) — Snake · Toxic theme · added 2026-12-05 13:49 UTC
 - 🏃 [Desert Runner #7894](games/game-7894.html) — Runner · Desert theme · added 2026-12-05 13:44 UTC
 - 🧱 [Space Breaker #7893](games/game-7893.html) — Breaker · Space theme · added 2026-12-05 13:39 UTC
 - 🧱 [Retro Breaker #7892](games/game-7892.html) — Breaker · Retro theme · added 2026-12-05 13:34 UTC
