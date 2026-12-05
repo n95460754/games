@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**7959 auto games so far.** Newest first:
+**7960 auto games so far.** Newest first:
 
+- 🧱 [Sunset Breaker #7960](games/game-7960.html) — Breaker · Sunset theme · added 2026-12-05 19:16 UTC
 - 🔫 [Sunset Blaster #7959](games/game-7959.html) — Blaster · Sunset theme · added 2026-12-05 19:11 UTC
 - 🎯 [Space Tap Rush #7958](games/game-7958.html) — Tap Rush · Space theme · added 2026-12-05 19:06 UTC
 - 🧱 [Retro Breaker #7957](games/game-7957.html) — Breaker · Retro theme · added 2026-12-05 19:01 UTC
