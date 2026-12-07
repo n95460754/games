@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**8428 auto games so far.** Newest first:
+**8429 auto games so far.** Newest first:
 
+- 🎯 [Forest Tap Rush #8429](games/game-8429.html) — Tap Rush · Forest theme · added 2026-12-07 10:41 UTC
 - 🧺 [Ocean Catch #8428](games/game-8428.html) — Catch · Ocean theme · added 2026-12-07 10:36 UTC
 - 🔫 [Toxic Blaster #8427](games/game-8427.html) — Blaster · Toxic theme · added 2026-12-07 10:31 UTC
 - 🧱 [Ocean Dodge #8426](games/game-8426.html) — Dodge · Ocean theme · added 2026-12-07 10:26 UTC
