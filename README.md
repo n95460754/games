@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**11684 auto games so far.** Newest first:
+**11685 auto games so far.** Newest first:
 
+- 🐦 [Lava Flap #11685](games/game-11685.html) — Flap · Lava theme · added 2026-12-18 20:08 UTC
 - 🎯 [Forest Tap Rush #11684](games/game-11684.html) — Tap Rush · Forest theme · added 2026-12-18 20:01 UTC
 - 🐍 [Toxic Snake #11683](games/game-11683.html) — Snake · Toxic theme · added 2026-12-18 19:55 UTC
 - 🐦 [Retro Flap #11682](games/game-11682.html) — Flap · Retro theme · added 2026-12-18 19:50 UTC
