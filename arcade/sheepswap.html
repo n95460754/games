@@ -35,7 +35,7 @@ A.add({id:'sheepswap',cat:'puzzle',icon:'🐑',name:'Размяната на о�
     g.sel=m-1;g.moves=0;g.wait=0;g.msg='';g.anim=null;},
   tgt(g,i){const r=g.row,v=r[i];if(!v)return -1;const d=v===1?1:-1;
     if(r[i+d]===0)return i+d;if(r[i+d]&&r[i+2*d]===0)return i+2*d;return -1;},
-  move(g,i){if(g.wait>0||i<0||i>=g.row.length)return;const t=this.tgt(g,i);
+  step(g,i){if(g.wait>0||i<0||i>=g.row.length)return;const t=this.tgt(g,i);
     if(t<0){if(g.row[i])A.beep(160,.08,'sawtooth');return;}
     g.anim={from:i,to:t,v:g.row[i],k:0};g.row[t]=g.row[i];g.row[i]=0;g.moves++;g.sel=t;A.beep(Math.abs(t-i)>1?660:520,.05,'triangle');
     const L=g.row.length,done=g.row.every((v,k)=>k<g.n?v===2:k===g.n?v===0:v===1);
@@ -45,9 +45,9 @@ A.add({id:'sheepswap',cat:'puzzle',icon:'🐑',name:'Размяната на о�
   key(g,k){const L=g.row.length;
     if(k==='ArrowLeft'||k==='KeyA'){for(let i=g.sel-1;i>=0;i--)if(g.row[i]){g.sel=i;break;}}
     else if(k==='ArrowRight'||k==='KeyD'){for(let i=g.sel+1;i<L;i++)if(g.row[i]){g.sel=i;break;}}
-    else if(k==='Space'||k==='Enter'||k==='ArrowUp'||k==='KeyW')this.move(g,g.sel);},
+    else if(k==='Space'||k==='Enter'||k==='ArrowUp'||k==='KeyW')this.step(g,g.sel);},
   geo(g){const L=g.row.length,s=Math.min(52,Math.floor(456/L));return {s,x0:Math.floor((480-s*L)/2),y:190};},
-  click(g,mx,my){const q=this.geo(g),i=Math.floor((mx-q.x0)/q.s);if(my>q.y-q.s*1.4&&my<q.y+q.s+10&&i>=0&&i<g.row.length){g.sel=i;this.move(g,i);}},
+  click(g,mx,my){const q=this.geo(g),i=Math.floor((mx-q.x0)/q.s);if(my>q.y-q.s*1.4&&my<q.y+q.s+10&&i>=0&&i<g.row.length){g.sel=i;this.step(g,i);}},
   update(g,dt){if(g.anim){g.anim.k+=dt*7;if(g.anim.k>=1)g.anim=null;}
     if(g.wait>0){g.wait-=dt;if(g.wait<=0){if(g.next)g.lv++;this.load(g);}}},
   sheep(x,y,s,v,sel){const w=s-4;A.block(x+2,y+w*.25,w,v===1?'#eeeeee':'#2a2a2a',w*.55);
