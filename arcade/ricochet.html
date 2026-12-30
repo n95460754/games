@@ -56,7 +56,7 @@ A.add({id:'ricochet',cat:'puzzle',icon:'🧊',name:'Рикошет на голе
       if(!best){for(let w=want-1;w>=2&&!best;w--){const o=[];for(let i=0;i<3;i++)for(let p=0;p<M;p++)if(reach[i][p]===w)o.push([i,p]);
         if(o.length){const [ti,tp]=A.pick(o);best={wr,wd,pos,ti,tp,par:w,low:1};}}}}
     Object.assign(g,best);g.start0=g.pos.slice();g.hist=[];g.moves=0;g.sel=g.ti;g.anim=null;g.done=0;},
-  move(g,d){if(g.anim||g.done)return;const i=g.sel,np=this.slide(g.pos,i,d,g.wr,g.wd);if(np===g.pos[i]){A.beep(160,.05);return;}
+  step(g,d){if(g.anim||g.done)return;const i=g.sel,np=this.slide(g.pos,i,d,g.wr,g.wd);if(np===g.pos[i]){A.beep(160,.05);return;}
     g.hist.push(g.pos.slice());g.anim={i,from:g.pos[i],to:np,t:0,len:Math.abs((np-g.pos[i]))/(d%2?1:RC_N)};g.pos[i]=np;g.moves++;A.beep(420,.05,'triangle');},
   win(g){const pts=g.moves<=g.par?10:Math.max(2,10-2*(g.moves-g.par));g.score+=pts;g.solved++;g.lvl++;g.time+=40;
     g.done=1.6;g.msg=(g.moves<=g.par?'Перфектно! ':'Браво! ')+'+'+pts;A.tune([523,659,784,1046]);},
@@ -65,14 +65,14 @@ A.add({id:'ricochet',cat:'puzzle',icon:'🧊',name:'Рикошет на голе
     else if(k==='Tab'){g.sel=(g.sel+1)%3;}
     else if(k==='KeyU'||k==='Backspace'){if(g.hist.length&&!g.anim){g.pos=g.hist.pop();g.moves--;A.beep(300,.04);}}
     else if(k==='KeyN'){g.time-=20;g.lvl=Math.max(0,g.lvl-1);this.newPuz(g);}
-    else{const d={ArrowUp:0,KeyW:0,ArrowRight:1,KeyD:1,ArrowDown:2,KeyS:2,ArrowLeft:3,KeyA:3}[k];if(d!==undefined)this.move(g,d);}},
+    else{const d={ArrowUp:0,KeyW:0,ArrowRight:1,KeyD:1,ArrowDown:2,KeyS:2,ArrowLeft:3,KeyA:3}[k];if(d!==undefined)this.step(g,d);}},
   geo(){return {cs:38,ox:26,oy:36};},
   click(g,mx,my){if(g.done)return;const {cs,ox,oy}=this.geo();
     if(mx>360){if(my>250&&my<290){if(g.hist.length&&!g.anim){g.pos=g.hist.pop();g.moves--;}}else if(my>300&&my<340){g.time-=20;g.lvl=Math.max(0,g.lvl-1);this.newPuz(g);}return;}
     const qx=Math.floor((mx-ox)/cs),qy=Math.floor((my-oy)/cs);
     if(qx>=0&&qy>=0&&qx<RC_N&&qy<RC_N){const p=qy*RC_N+qx,k=g.pos.indexOf(p);if(k>=0){g.sel=k;A.beep(600,.03);return;}}
     const p=g.pos[g.sel],sx=ox+(p%RC_N+.5)*cs,sy=oy+(((p/RC_N)|0)+.5)*cs,dx=mx-sx,dy=my-sy;
-    this.move(g,Math.abs(dx)>Math.abs(dy)?(dx>0?1:3):(dy>0?2:0));},
+    this.step(g,Math.abs(dx)>Math.abs(dy)?(dx>0?1:3):(dy>0?2:0));},
   update(g,dt){if(g.fl)g.fl.t-=dt;
     if(g.anim){g.anim.t+=dt*14/Math.max(1,g.anim.len);if(g.anim.t>=1){g.anim=null;if(g.pos[g.ti]===g.tp)this.win(g);}}
     if(g.done){g.done-=dt;if(g.done<=0){g.done=0;this.newPuz(g);}return;}
