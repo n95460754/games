@@ -619,8 +619,9 @@ Three.js is © Three.js Authors, released under the [MIT License](https://github
 A new mini-game is generated and added here automatically **every 5 minutes** by a GitHub Action ([`scripts/generate-game.js`](scripts/generate-game.js)).
 
 <!-- AUTO-GAMES:START -->
-**15206 auto games so far.** Newest first:
+**15207 auto games so far.** Newest first:
 
+- 🔫 [Forest Blaster #15207](games/game-15207.html) — Blaster · Forest theme · added 2026-12-31 04:16 UTC
 - 🧱 [Lava Dodge #15206](games/game-15206.html) — Dodge · Lava theme · added 2026-12-31 04:11 UTC
 - 🔫 [Candy Blaster #15205](games/game-15205.html) — Blaster · Candy theme · added 2026-12-31 04:06 UTC
 - 🏃 [Lava Runner #15204](games/game-15204.html) — Runner · Lava theme · added 2026-12-31 04:01 UTC
