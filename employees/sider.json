@@ -1,16 +1,7 @@
 {
- "runs": 15373,
- "fixed_total": 2665608,
+ "runs": 15374,
+ "fixed_total": 2665786,
  "history": [
-  {
-   "round": 15359,
-   "at": "2027-01-01T18:00:24.557Z",
-   "workers": 528,
-   "idle_before": 178,
-   "idle_after": 0,
-   "fixer": "Brave-AI",
-   "given": 178
-  },
   {
    "round": 15360,
    "at": "2027-01-01T18:05:26.843Z",
@@ -271,15 +262,24 @@
    "idle_after": 0,
    "fixer": "Gemini",
    "given": 181
+  },
+  {
+   "round": 15389,
+   "at": "2027-01-01T20:31:32.216Z",
+   "workers": 528,
+   "idle_before": 178,
+   "idle_after": 0,
+   "fixer": "Brave-AI",
+   "given": 178
   }
  ],
  "last": {
-  "round": 15388,
-  "at": "2027-01-01T20:26:30.002Z",
+  "round": 15389,
+  "at": "2027-01-01T20:31:32.216Z",
   "workers": 528,
-  "idle_before": 181,
+  "idle_before": 178,
   "idle_after": 0,
-  "fixer": "Gemini",
-  "given": 181
+  "fixer": "Brave-AI",
+  "given": 178
  }
 }
